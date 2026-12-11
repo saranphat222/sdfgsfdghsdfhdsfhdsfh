@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Grain — ดินสอไม้ซีดาร์ เลือกสีเอง</title>
+  <meta name="description" content="ดินสอไม้ซีดาร์ 6 สี 5 ความเข้ม เลือกสีด้ามและไส้ที่ใช่ แล้วสั่งได้ทันที">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="bar">
+    <a class="logo" href="#" aria-label="Grain หน้าแรก">Grain<span>.</span></a>
+    <nav class="nav" aria-label="เมนูหลัก">
+      <a href="#hero">ดินสอ</a>
+      <a href="#craft">ทำจากอะไร</a>
+      <a href="#footer">ติดต่อ</a>
+    </nav>
+    <button class="cart-btn" id="cartBtn" aria-label="เปิดตะกร้า">
+      ตะกร้า <span class="cart-count" id="cartCount">0</span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero" id="hero" aria-label="เลือกสีดินสอ">
+      <p class="bigword" id="bigword" aria-hidden="true">Cedar</p>
+
+      <div class="intro">
+        <p class="index"><span id="idx">01</span> / 06</p>
+        <h1 class="title">ดินสอที่เหลาแล้ว<br>ยังหอมไม้</h1>
+        <p class="lede">ด้ามไม้ซีดาร์ทาแล็กเกอร์ 7 ชั้น ไส้กราไฟต์จากญี่ปุ่น เหลาง่าย ไม่หักกลางทาง</p>
+        <p class="model"><span id="modelTh">เหลืองซีดาร์</span> · <span id="gradeLabel">HB</span></p>
+      </div>
+
+      <div class="stage" id="stage">
+        <div class="pencil-wrap" id="pencilWrap">
+          <svg class="pencil" id="pencil" viewBox="0 0 1000 120" role="img" aria-label="ดินสอสีที่เลือก">
+            <defs>
+              <linearGradient id="ferrule" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#E9D6A2"/>
+                <stop offset=".35" stop-color="#C9A55A"/>
+                <stop offset=".7" stop-color="#9C7A34"/>
+                <stop offset="1" stop-color="#C9A55A"/>
+              </linearGradient>
+              <linearGradient id="eraser" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#F0A9A0"/>
+                <stop offset="1" stop-color="#C8706A"/>
+              </linearGradient>
+              <linearGradient id="wood" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#F3D9B1"/>
+                <stop offset="1" stop-color="#D4A876"/>
+              </linearGradient>
+            </defs>
+            <rect x="20" y="22" width="80" height="76" rx="14" fill="url(#eraser)"/>
+            <rect x="88" y="18" width="92" height="84" fill="url(#ferrule)"/>
+            <g stroke="#7F6128" stroke-opacity=".55" stroke-width="2">
+              <line x1="104" y1="18" x2="104" y2="102"/><line x1="112" y1="18" x2="112" y2="102"/>
+              <line x1="156" y1="18" x2="156" y2="102"/><line x1="164" y1="18" x2="164" y2="102"/>
+            </g>
+            <rect class="f-light" x="180" y="18" width="600" height="26"/>
+            <rect class="f-base" x="180" y="44" width="600" height="32"/>
+            <rect class="f-dark" x="180" y="76" width="600" height="26"/>
+            <text class="stamp" id="stamp" x="250" y="66">GRAIN · CEDAR · HB</text>
+            <path d="M780 18 L780 102 L790 96 L798 102 L806 94 L814 102 L822 96 L830 102 L960 64 L960 56 L830 18 L822 24 L814 18 L806 26 L798 18 L790 24 Z" fill="url(#wood)"/>
+            <path class="lacquer-edge" d="M780 18 L790 24 L798 18 L806 26 L814 18 L822 24 L830 18 L830 102 L822 96 L814 102 L806 94 L798 102 L790 96 L780 102 Z"/>
+            <path class="tip" id="tip" d="M922 47 L980 60 L922 73 Z"/>
+          </svg>
+          <div class="shadow" aria-hidden="true"></div>
+        </div>
+        <div class="shavings" id="shavings" aria-hidden="true"></div>
+      </div>
+
+      <aside class="buy" aria-label="รายละเอียดการสั่งซื้อ">
+        <p class="price"><span id="price">฿45</span><small id="priceUnit">/ แท่ง</small></p>
+
+        <fieldset class="group">
+          <legend>ความเข้มไส้</legend>
+          <div class="seg" id="grades" role="radiogroup"></div>
+        </fieldset>
+
+        <figure class="sample">
+          <svg viewBox="0 0 300 48" aria-hidden="true">
+            <path id="sampleStroke" d="M6 30 C 40 6, 70 44, 104 24 S 170 8, 200 28 S 262 40, 294 18" fill="none" stroke-linecap="round"/>
+          </svg>
+          <figcaption id="sampleCap">HB เข้มกลาง ใช้ได้ทั้งเขียนและร่าง</figcaption>
+        </figure>
+
+        <fieldset class="group">
+          <legend>จำนวน</legend>
+          <div class="seg" id="packs" role="radiogroup"></div>
+        </fieldset>
+
+        <button class="add" id="addBtn">ใส่ตะกร้า</button>
+      </aside>
+
+      <div class="swatches" id="swatches" role="radiogroup" aria-label="สีด้ามดินสอ"></div>
+    </section>
+
+    <section class="craft" id="craft">
+      <h2>สามส่วน ที่ทำให้เขียนแล้วไม่อยากวาง</h2>
+      <ol class="parts">
+        <li>
+          <span class="num">7</span>
+          <h3>ชั้นแล็กเกอร์</h3>
+          <p>ทาแล้วขัดทีละชั้น จับนานมือไม่ลื่น สีไม่ลอกแม้ตกกระเป๋าทุกวัน</p>
+        </li>
+        <li>
+          <span class="num">2.2<small>มม.</small></span>
+          <h3>ไส้กราไฟต์</h3>
+          <p>อบที่ 1,000°C ให้เนื้อแน่น เส้นเรียบ ลบออกได้สะอาดบนกระดาษทั่วไป</p>
+        </li>
+        <li>
+          <span class="num">18<small>ซม.</small></span>
+          <h3>ไม้ซีดาร์</h3>
+          <p>ไม้เนื้ออ่อนจากป่าปลูก เหลาด้วยกบเหลาธรรมดาได้คม ไม่แตกเป็นเสี้ยน</p>
+        </li>
+      </ol>
+    </section>
+  </main>
+
+  <footer class="foot" id="footer">
+    <p class="logo">Grain<span>.</span></p>
+    <p>ร้านดินสอเล็กๆ ส่งทั่วประเทศ ภายใน 2 วันทำการ · hello@grain.co.th</p>
+  </footer>
+
+  <div class="drawer" id="drawer" aria-hidden="true">
+    <div class="drawer-scrim" data-close></div>
+    <aside class="drawer-panel" role="dialog" aria-modal="true" aria-labelledby="drawerTitle">
+      <header>
+        <h2 id="drawerTitle">ตะกร้าของคุณ</h2>
+        <button class="close" data-close aria-label="ปิดตะกร้า">ปิด</button>
+      </header>
+      <ul class="lines" id="lines"></ul>
+      <p class="empty" id="empty">ยังไม่มีดินสอในตะกร้า</p>
+      <footer>
+        <p class="total"><span>รวม</span><strong id="total">฿0</strong></p>
+        <button class="add checkout" id="checkout" disabled>ไปชำระเงิน</button>
+      </footer>
+    </aside>
+  </div>
+
+  <p class="toast" id="toast" role="status" aria-live="polite"></p>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
+
